@@ -1,0 +1,4 @@
+- A computer executes operations mechanically: It doesn't understand in the human sense. It follows rules.
+- Code is just text until interpreted.
+- **Semantics vs Synatx ? = Learn!!**
+- Execution happens over time.
